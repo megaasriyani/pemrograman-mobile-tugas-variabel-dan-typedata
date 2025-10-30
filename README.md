@@ -20,3 +20,8 @@ Perhitungan gaji:
 ## Cara Menjalankan Program
 1. Pastikan Dart sudah terinstall. Cek dengan perintah di git bash dengan perintah : 
    dart --version
+
+
+
+   link youtube Uts mobile https://youtu.be/xQklKjIGgC0
+   
